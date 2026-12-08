@@ -14,7 +14,6 @@ But building a powerful PC isn't just about buying the most expensive components
 
 The future of PC gaming is not just about higher FPS. It's about better performance, smarter technology, improved efficiency, and more immersive experience
 The next generation of PC gaming is already taking sha
-1
-2
-
-sdf
+5
+5
+5
